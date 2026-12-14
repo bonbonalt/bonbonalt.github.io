@@ -4,7 +4,7 @@ body {
 header {
   font-family: arial;
   color: #0b7eb8;
-  font-size: 43px;  
+  font-size: 30px;  
   line-spacing: 1;
   border-bottom: 12px solid #00000F;
 }
@@ -13,8 +13,13 @@ header {
  font-weight: bold;
 }
 #links {
-  border-bottom: 5px dotted black;
+  border-bottom: 5px #666666;
 }
-
+.bloxd {
+  background: white;
+  font-weight: bold;
+  font-family: comic-sans;
+  font-size: 14px;
+}
 
 
